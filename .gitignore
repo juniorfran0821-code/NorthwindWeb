@@ -1,0 +1,28 @@
+# Build results
+bin/
+obj/
+
+# User secrets (NEVER commit)
+**/secrets.json
+
+# ASP.NET
+**/appsettings.Development.json
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+**/packages/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
